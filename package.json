@@ -1,0 +1,8 @@
+{
+  "name": "koala-otp-server",
+  "version": "1.0.0",
+  "description": "Automatic OTP server for KOALA MATCHA loyalty card",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.19.2" }
+}
